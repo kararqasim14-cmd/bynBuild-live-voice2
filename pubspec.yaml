@@ -1,0 +1,16 @@
+name: live_voice
+description: Voice live rooms with hosts and agencies
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  supabase_flutter: ^2.5.6
+  agora_rtc_engine: ^6.5.0
+  permission_handler: ^11.3.1
+flutter:
+  uses-material-design: true
